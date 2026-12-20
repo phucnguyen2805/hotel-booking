@@ -1,8 +1,26 @@
-# Redis demo commands
-SET cache:hotels:all "[]" EX 300
+# Redis demo - cache, leaderboard, OTP
+# Bật redis-server trước, rồi mở redis-cli
+
+# ----- 1. Cache danh sách hotel (TTL 5 phút) -----
+SET cache:hotels:all "[{\"hotelId\":\"H01\",\"name\":\"Khách sạn Biển Xanh\"},{\"hotelId\":\"H02\",\"name\":\"Grand Saigon\"}]" EX 300
+SET cache:hotels:danang "[{\"hotelId\":\"H01\",\"name\":\"Khách sạn Biển Xanh\"}]" EX 300
+GET cache:hotels:all
+TTL cache:hotels:all
+
+# ----- 2. Leaderboard (Sorted Set) - điểm phổ biến hotel -----
+ZADD leaderboard:hotels 12 H01
+ZADD leaderboard:hotels 9 H02
+ZADD leaderboard:hotels 7 H03
+ZADD leaderboard:hotels 15 H04
+ZADD leaderboard:hotels 5 H05
 ZINCRBY leaderboard:hotels 1 H01
-ZINCRBY leaderboard:hotels 1 H02
 ZREVRANGE leaderboard:hotels 0 9 WITHSCORES
-SET otp:demo@gmail.com 123456 EX 300
+
+# ----- 3. OTP (TTL 5 phút) -----
+SET otp:admin@example.com 123456 EX 300
+SET otp:nguyenvana@gmail.com 654321 EX 300
+GET otp:admin@example.com
+TTL otp:admin@example.com
+
+# ----- 4. Xem toàn bộ key -----
 KEYS *
-TTL otp:demo@gmail.com

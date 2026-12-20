@@ -1,0 +1,293 @@
+[ {
+  "password" : "123456",
+  "role" : "CUSTOMER",
+  "SK" : "META",
+  "name" : "Nguyen Van B",
+  "PK" : "USER#UDFA5C2",
+  "email" : "vanb@gmail.com"
+}, {
+  "password" : "admin123",
+  "role" : "ADMIN",
+  "SK" : "META",
+  "name" : "Administrator",
+  "PK" : "USER#A001",
+  "email" : "admin@example.com"
+}, {
+  "createdAt" : "2026-09-10T10:00:00Z",
+  "total" : 3600000,
+  "checkIn" : "2026-09-15",
+  "SK" : "BOOKING#B001",
+  "PK" : "GUEST#G01",
+  "hotelId" : "H01",
+  "checkOut" : "2026-09-17",
+  "paymentStatus" : "paid",
+  "roomId" : "R101",
+  "status" : "cancelled"
+}, {
+  "createdAt" : "2026-09-10T10:28:45.602001900Z",
+  "total" : 3600000,
+  "checkIn" : "2026-09-17",
+  "SK" : "BOOKING#B7D2EA2",
+  "PK" : "GUEST#G01",
+  "hotelId" : "H01",
+  "checkOut" : "2026-09-20",
+  "roomId" : "R102",
+  "status" : "cancelled"
+}, {
+  "createdAt" : "2026-09-10T09:12:31.056791600Z",
+  "total" : 3600000,
+  "checkIn" : "2026-09-20",
+  "SK" : "BOOKING#B8BA2EF",
+  "PK" : "GUEST#G01",
+  "hotelId" : "H01",
+  "checkOut" : "2026-09-22",
+  "roomId" : "R101",
+  "status" : "cancelled"
+}, {
+  "createdAt" : "2026-09-10T10:24:27.860059500Z",
+  "total" : 3600000,
+  "checkIn" : "2026-09-25",
+  "SK" : "BOOKING#BB75FF1",
+  "PK" : "GUEST#G01",
+  "hotelId" : "H01",
+  "checkOut" : "2026-09-27",
+  "roomId" : "R101",
+  "status" : "cancelled"
+}, {
+  "phone" : "0909123456",
+  "SK" : "META",
+  "name" : "Nguyen Van A",
+  "PK" : "GUEST#G01",
+  "email" : "vana@example.com"
+}, {
+  "createdAt" : "2026-12-20T02:08:23.493512400Z",
+  "actorId" : "A001",
+  "SK" : "LOG#2026-12-20T02:08:23.493512400Z#0fa6ec63",
+  "action" : "SEED",
+  "PK" : "AUDIT",
+  "detail" : "Seed demo hotels/rooms"
+}, {
+  "address" : "01 Nguyễn Huệ, Q.1",
+  "GSI1PK" : "CITY#Hồ Chí Minh",
+  "city" : "Hồ Chí Minh",
+  "GSI1SK" : "HOTEL#H02",
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797735532/hotel-booking/hotels/pmfnbquinjftpuguj5xx.jpg",
+  "SK" : "META",
+  "name" : "Grand Saigon",
+  "PK" : "HOTEL#H02",
+  "stars" : 5
+}, {
+  "maxGuest" : 2,
+  "price" : 1800000,
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797735994/hotel-booking/rooms/st0tvixehdcroswgg5kq.jpg",
+  "SK" : "ROOM#R201",
+  "PK" : "HOTEL#H02",
+  "type" : "Deluxe",
+  "status" : "available"
+}, {
+  "maxGuest" : 4,
+  "price" : 2500000,
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797736004/hotel-booking/rooms/nonhknahuypuvs0vmfsy.jpg",
+  "SK" : "ROOM#R202",
+  "PK" : "HOTEL#H02",
+  "type" : "Deluxe",
+  "status" : "available"
+}, {
+  "address" : "88 Trần Phú",
+  "GSI1PK" : "CITY#Nha Trang",
+  "city" : "Nha Trang",
+  "GSI1SK" : "HOTEL#H04",
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797735545/hotel-booking/hotels/pjhbr0pjibztsqouqgyn.jpg",
+  "SK" : "META",
+  "name" : "Nha Trang Bay Resort",
+  "PK" : "HOTEL#H04",
+  "stars" : 5
+}, {
+  "maxGuest" : 3,
+  "price" : 2000000,
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797736023/hotel-booking/rooms/wcxph3slhe8qo2fgahvc.jpg",
+  "SK" : "ROOM#R401",
+  "PK" : "HOTEL#H04",
+  "type" : "Superior",
+  "status" : "booked"
+}, {
+  "maxGuest" : 6,
+  "price" : 3500000,
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797736031/hotel-booking/rooms/ao3soxrcm9ucdxbpt2pr.jpg",
+  "SK" : "ROOM#R402",
+  "PK" : "HOTEL#H04",
+  "type" : "Superior",
+  "status" : "available"
+}, {
+  "address" : "45 Hàng Bông, Hoàn Kiếm",
+  "GSI1PK" : "CITY#Hà Nội",
+  "city" : "Hà Nội",
+  "GSI1SK" : "HOTEL#H03",
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797735554/hotel-booking/hotels/tl0nmhvfxjzx6qnan8nk.jpg",
+  "SK" : "META",
+  "name" : "Hanoi Heritage Hotel",
+  "PK" : "HOTEL#H03",
+  "stars" : 4
+}, {
+  "maxGuest" : 2,
+  "price" : 700000,
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797736041/hotel-booking/rooms/slnhjwrx7haitr3icogj.jpg",
+  "SK" : "ROOM#R301",
+  "PK" : "HOTEL#H03",
+  "type" : "Standard",
+  "status" : "booked"
+}, {
+  "maxGuest" : 5,
+  "price" : 1400000,
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797736050/hotel-booking/rooms/fp2gks75wntvmaea0fym.jpg",
+  "SK" : "ROOM#R302",
+  "PK" : "HOTEL#H03",
+  "type" : "Deluxe",
+  "status" : "available"
+}, {
+  "createdAt" : "2026-12-20T03:04:28.398758500Z",
+  "total" : 1400000,
+  "checkIn" : "2026-12-22",
+  "SK" : "BOOKING#BD45EEC",
+  "PK" : "GUEST#U38D978",
+  "hotelId" : "H03",
+  "checkOut" : "2026-12-24",
+  "roomId" : "R301",
+  "status" : "confirmed"
+}, {
+  "password" : "123456",
+  "role" : "CUSTOMER",
+  "SK" : "META",
+  "name" : "Lê Văn C",
+  "PK" : "USER#U38D978",
+  "email" : "levanc@gmail.com"
+}, {
+  "createdAt" : "2026-09-10T10:46:33.846673200Z",
+  "total" : 2400000,
+  "checkIn" : "2026-09-18",
+  "SK" : "BOOKING#B819AEB",
+  "PK" : "GUEST#UDFA5C2",
+  "hotelId" : "H01",
+  "checkOut" : "2026-09-20",
+  "paymentStatus" : "paid",
+  "roomId" : "R102",
+  "status" : "cancelled"
+}, {
+  "createdAt" : "2026-12-20T03:02:51.639297300Z",
+  "total" : 8000000,
+  "checkIn" : "2026-12-20",
+  "SK" : "BOOKING#B6FFBB4",
+  "PK" : "GUEST#U7073FA",
+  "hotelId" : "H04",
+  "checkOut" : "2026-12-24",
+  "roomId" : "R401",
+  "status" : "confirmed"
+}, {
+  "address" : "15 Trần Hưng Đạo",
+  "GSI1PK" : "CITY#Đà Lạt",
+  "city" : "Đà Lạt",
+  "GSI1SK" : "HOTEL#H05",
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797735565/hotel-booking/hotels/tzvjqehq2wtdroxfjgle.jpg",
+  "SK" : "META",
+  "name" : "Đà Lạt Pine Villa",
+  "PK" : "HOTEL#H05",
+  "stars" : 3
+}, {
+  "maxGuest" : 2,
+  "price" : 600000,
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797736061/hotel-booking/rooms/ejifa5158kczbpsl5h8r.jpg",
+  "SK" : "ROOM#R501",
+  "PK" : "HOTEL#H05",
+  "type" : "Standard",
+  "status" : "available"
+}, {
+  "maxGuest" : 4,
+  "price" : 1100000,
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797736068/hotel-booking/rooms/ibpm4hwd2gbuznytsvlb.jpg",
+  "SK" : "ROOM#R502",
+  "PK" : "HOTEL#H05",
+  "type" : "Deluxe",
+  "status" : "available"
+}, {
+  "address" : "12 Trần Phú, Hải Châu",
+  "GSI1PK" : "CITY#Đà Nẵng",
+  "city" : "Đà Nẵng",
+  "GSI1SK" : "HOTEL#H01",
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797735574/hotel-booking/hotels/cbhbhxv0onjpvzysnnop.jpg",
+  "SK" : "META",
+  "name" : "Khách sạn Biển Xanh",
+  "PK" : "HOTEL#H01",
+  "stars" : 4
+}, {
+  "maxGuest" : 2,
+  "price" : 800000,
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797736078/hotel-booking/rooms/emapcks1pk89aa8e90dk.jpg",
+  "SK" : "ROOM#R101",
+  "PK" : "HOTEL#H01",
+  "type" : "Standard",
+  "status" : "available"
+}, {
+  "maxGuest" : 4,
+  "price" : 1200000,
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797736085/hotel-booking/rooms/w84qoipelenxsvas6w0t.jpg",
+  "SK" : "ROOM#R102",
+  "PK" : "HOTEL#H01",
+  "type" : "Superior",
+  "status" : "booked"
+}, {
+  "maxGuest" : 3,
+  "price" : 1500000,
+  "imageUrl" : "https://res.cloudinary.com/dpof0uvuf/image/upload/v1797736092/hotel-booking/rooms/hisn5e1dfiwc2htdxqxx.jpg",
+  "SK" : "ROOM#R103",
+  "PK" : "HOTEL#H01",
+  "type" : "Deluxe",
+  "status" : "available"
+}, {
+  "password" : "123456",
+  "role" : "CUSTOMER",
+  "SK" : "META",
+  "name" : "Nguyen Van B",
+  "PK" : "USER#U22F2F0",
+  "email" : "vanb@example.com",
+  "status" : "locked"
+}, {
+  "password" : "123456",
+  "role" : "CUSTOMER",
+  "SK" : "META",
+  "name" : "Nguyễn Văn A",
+  "PK" : "USER#U7073FA",
+  "email" : "nguyenvana@gmail.com"
+}, {
+  "createdAt" : "2026-09-10T11:00:00Z",
+  "total" : 1800000,
+  "checkIn" : "2026-09-20",
+  "SK" : "BOOKING#B002",
+  "PK" : "GUEST#G02",
+  "hotelId" : "H02",
+  "checkOut" : "2026-09-22",
+  "roomId" : "R101",
+  "status" : "cancelled"
+}, {
+  "phone" : "0912345678",
+  "SK" : "META",
+  "name" : "Tran Thi B",
+  "PK" : "GUEST#G02",
+  "email" : "thib@example.com"
+}, {
+  "password" : "123456",
+  "role" : "CUSTOMER",
+  "SK" : "META",
+  "name" : "Phạm Thị D",
+  "PK" : "USER#U211242",
+  "email" : "phamthid@gmail.com"
+}, {
+  "createdAt" : "2026-12-20T03:05:19.983282200Z",
+  "total" : 2400000,
+  "checkIn" : "2026-12-21",
+  "SK" : "BOOKING#B4B2E43",
+  "PK" : "GUEST#U211242",
+  "hotelId" : "H01",
+  "checkOut" : "2026-12-23",
+  "roomId" : "R102",
+  "status" : "confirmed"
+} ]
